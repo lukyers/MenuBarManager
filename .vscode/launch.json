@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:MenuBarManager}",
+            "name": "Debug MenuBarManager",
+            "target": "MenuBarManager",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug MenuBarManager"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:MenuBarManager}",
+            "name": "Release MenuBarManager",
+            "target": "MenuBarManager",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release MenuBarManager"
+        }
+    ]
+}
